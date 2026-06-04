@@ -313,3 +313,11 @@ If MTPLX powers a public project, product, benchmark, article, or research resul
 For academic or technical writing, cite the repository using [CITATION.cff](CITATION.cff).
 
 — Built by [Youssof Altoukhi](https://github.com/youssofal). Contributions, bug reports, and benchmark replications welcome via [Issues](https://github.com/youssofal/mtplx/issues).
+
+## Related Hapa nodes
+
+- [Hapa LLaDA Node](https://github.com/calderwong/hapa-llada-node) — Local LLM/completion node adjacent to MTPLX model-serving experiments.
+- [Hapa MLX Station](https://github.com/calderwong/hapa-mlx-station) — Apple Silicon generation station sharing MLX/runtime concerns.
+- [Hapa Chat App](https://github.com/calderwong/hapa-chat-app) — Local chat/workroom surface that can consume OpenAI-compatible model endpoints.
+- [Hermes](https://github.com/calderwong/hermes) — Agent desktop that can route local model/provider calls through compatible endpoints.
+- [Hapa Telemetry Node](https://github.com/calderwong/hapa-telemetry-node) — Health and discovery layer for local model server status.
