@@ -17,6 +17,16 @@ This file is a publication-safe cross-link for humans and AIs. It describes how 
 
 This repo is part of the Hapa ecosystem and should remain linked to the shared front door, wiki, memory, board, and vault contracts.
 
+## Ownership boundary
+
+- Original project: [MTPLX by Youssof Altoukhi](https://github.com/youssofal/mtplx).
+- Hapa publication fork: [calderwong/mtplx](https://github.com/calderwong/mtplx).
+- Relationship: **Adapted + Integrated**.
+- Hapa-owned additions: this connectivity document, launcher, related-node links, and ecosystem support.
+- Upstream-owned work: the speculative-decoding runtime, algorithms, releases, validation evidence, and reported approximately 2.24x Apple Silicon result.
+
+Approved summary: “Hapa integrates with and contributes ecosystem support around MTPLX.” Do not describe the upstream runtime or benchmark as a Hapa invention.
+
 ## Reads From
 
 - Hapa ecosystem docs and node manifests.

@@ -19,6 +19,17 @@
 
 ---
 
+## Ownership and Hapa fork attribution
+
+| Role | Source | What it owns |
+| --- | --- | --- |
+| Upstream MTPLX | [youssofal/mtplx](https://github.com/youssofal/mtplx), by [Youssof Altoukhi](https://github.com/youssofal) | The native-MTP speculative-decoding runtime, algorithms, releases, validation evidence, and the reported **~2.24x** Apple Silicon result. |
+| Hapa integration fork | [calderwong/mtplx](https://github.com/calderwong/mtplx) | Hapa connectivity documentation, launcher, related-node links, and ecosystem support added on top of upstream. |
+
+**Hapa relationship: Adapted + Integrated.** Hapa integrates with and contributes ecosystem support around MTPLX. Hapa does **not** claim authorship of the upstream runtime, v0.3.7 release evidence, or ~2.24x benchmark. Preserve [`NOTICE`](NOTICE), [`CITATION.cff`](CITATION.cff), the Apache-2.0 license, and upstream commit history when publishing this fork.
+
+---
+
 **Permissive open source.** MTPLX is Apache-2.0: you can use it, modify it, and ship it commercially. If you redistribute MTPLX, keep the license and NOTICE attribution; for public projects and research, visible credit or citation is strongly appreciated.
 
 MTPLX runs **the model's own built-in MTP heads** as a speculative drafter, with **exact probability-ratio acceptance + residual correction** — not the greedy-argmax trick most fast-decode tools use at T>0. That means real coding settings (`temperature=0.6`, `top_p=0.95`, `top_k=20`) actually get the speculative speedup *and* keep the target model's distribution.
