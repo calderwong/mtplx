@@ -1,0 +1,14 @@
+{
+  "id": "mtplx",
+  "name": "MTPLX",
+  "intention": "Provide speculative decoding on Apple Silicon through the MTPLX runtime used by Cymatica.",
+  "kind": "upstream-integration",
+  "stage": "source-reference",
+  "upstream": "https://github.com/youssofal/MTPLX",
+  "parent": "cymatica",
+  "docs": [
+    "README.md",
+    "AGENTS.md"
+  ],
+  "scope": "Hapa integration metadata only. Upstream documentation controls runtime, licensing, compatibility and benchmark claims. Model files and prompts stay local."
+}
